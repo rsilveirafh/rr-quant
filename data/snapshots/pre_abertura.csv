@@ -1245,3 +1245,17 @@ coletado_em_brt,qualidade_horario,campo,ticker,preco,barra_em
 2026-12-31T17:14:56-03:00,fora_da_janela,dxy,DX-Y.NYB,107.4509964,2026-12-31 15:04:00-05:00
 2026-12-31T17:14:56-03:00,fora_da_janela,vix,^VIX,18.15999985,2026-12-31 14:59:00-05:00
 2026-12-31T17:14:56-03:00,fora_da_janela,ibovespa,^BVSP,168104.0469,2026-12-30 15:00:00-05:00
+2027-01-01T17:31:49-03:00,fora_da_janela,asia_nikkei,^N225,61060.46094,2026-12-30 01:30:00-05:00
+2027-01-01T17:31:49-03:00,fora_da_janela,asia_hang_seng,^HSI,22713.64062,2026-12-30 23:06:00-05:00
+2027-01-01T17:31:49-03:00,fora_da_janela,asia_kospi,^KS11,5177.799805,2026-12-30 01:00:00-05:00
+2027-01-01T17:31:49-03:00,fora_da_janela,europa_dax,^GDAXI,26585.06055,2026-12-30 11:30:00-05:00
+2027-01-01T17:31:49-03:00,fora_da_janela,europa_eurostoxx,^STOXX50E,6300.810059,2026-12-30 11:30:00-05:00
+2027-01-01T17:31:49-03:00,fora_da_janela,futuro_sp500,ES=F,,
+2027-01-01T17:31:49-03:00,fora_da_janela,futuro_nasdaq,NQ=F,,
+2027-01-01T17:31:49-03:00,fora_da_janela,ewz,EWZ,29.92,2026-12-31 19:58:00-05:00
+2027-01-01T17:31:49-03:00,fora_da_janela,brent,BZ=F,,
+2027-01-01T17:31:49-03:00,fora_da_janela,cobre,HG=F,,
+2027-01-01T17:31:49-03:00,fora_da_janela,usd_brl,BRL=X,5.70539999,2027-01-01 05:58:00-05:00
+2027-01-01T17:31:49-03:00,fora_da_janela,dxy,DX-Y.NYB,107.4469986,2026-12-31 18:00:00-05:00
+2027-01-01T17:31:49-03:00,fora_da_janela,vix,^VIX,,
+2027-01-01T17:31:49-03:00,fora_da_janela,ibovespa,^BVSP,168104.0469,2026-12-30 15:00:00-05:00
